@@ -22,12 +22,12 @@ More details and code examples on the PIC16F13276 can be found at the following 
 - [PIC16F13276 Product Page](https://www.microchip.com/en-us/product/PIC16F13276)
 - [PIC16F13276 Code Examples on Discover](https://mplab-discover.microchip.com/v2?dsl=PIC16F13276)
 - [PIC16F13276 Code Examples on GitHub](https://github.com/microchip-pic-avr-examples/?q=PIC16F13276)
-- [X27.168 Switec Motor Datasheet](https://guy.carpenter.id.au/gaugette/resources/switec/X25_xxx_01_SP_E-1.pdf)
+- [X27.168 Switec Motor Data Sheet](https://guy.carpenter.id.au/gaugette/resources/switec/X25_xxx_01_SP_E-1.pdf)
 
 ## Software Used
 
-- [MPLAB® X IDE v6.30 or newer](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide) or [MPLAB® Tools for VS Code®](https://www.microchip.com/en-us/tools-resources/develop/mplab-tools-vs-code)
-- [MPLAB® XC8 v3.10 or newer](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers)
+- [MPLAB® X IDE v6.30 or newer](https://www.microchip.com/en-us/tools-resources/develop/mplab-x-ide?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_PIC16F13276&utm_content=pic16f13276-metronome-mplab-mcc-github&utm_bu=MCU08) or [MPLAB® Tools for VS Code®](https://www.microchip.com/en-us/tools-resources/develop/mplab-tools-vs-code?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_PIC16F13276&utm_content=pic16f13276-metronome-mplab-mcc-github&utm_bu=MCU08)
+- [MPLAB® XC8 v3.10 or newer](https://www.microchip.com/en-us/tools-resources/develop/mplab-xc-compilers?utm_source=GitHub&utm_medium=TextLink&utm_campaign=MCU8_PIC16F13276&utm_content=pic16f13276-metronome-mplab-mcc-github&utm_bu=MCU08)
 - [PIC16F1xxxx_DFP v1.29.444 or newer](https://packs.download.microchip.com/)
 
 ## Hardware Used
@@ -164,7 +164,7 @@ This example demonstrates the capabilities of the CLB, a CIP that can generate t
 
 ##  How to Program the Curiosity Nano Board
 
-This chapter demonstrates how to use the MPLAB X IDE to program a PIC® device with an `Example_Project.X`. This is applicable to other projects.
+This chapter demonstrates how to use the MPLAB X IDE to program a PIC® device with an `Example_Project.X`. This is applicable to other projects, too.
 
 1.  Connect the board to the PC.
 
@@ -179,9 +179,9 @@ This chapter demonstrates how to use the MPLAB X IDE to program a PIC® device w
     <br><img src="images/Program_Clean_and_Build.png" width="600">
 
 5.  Select **PICxxxxx Curiosity Nano** in the Connected Hardware Tool section of the project settings:
-    <br>Right click the project and click **Properties**.
-    <br>Click the arrow under the Connected Hardware Tool.
-    <br>Select **PICxxxxx Curiosity Nano** (click the **SN**), click **Apply** and then click **OK**.
+    <br>a. Right click the project and click **Properties**.
+    <br>b. Click the arrow under the Connected Hardware Tool.
+    <br>c. Select **PICxxxxx Curiosity Nano** (click the **SN**), click **Apply** and then click **OK**.
     <br><img src="images/Program_Tool_Selection.png" width="600">
 
 6.  Program the project to the board.
